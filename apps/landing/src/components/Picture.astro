@@ -1,0 +1,35 @@
+---
+import type { PictureId } from "../i18n/copy";
+
+interface Props {
+  name: PictureId;
+}
+
+const art = {
+  mountains: {
+    sky: "#f3a983",
+    sun: 52,
+    back: ["#6b4c86", "M0 54 22 20 40 44 50 30 72 54z"],
+    front: ["#4b376d", "M30 54 50 30 72 54z"],
+  },
+  forest: {
+    sky: "#a9d3a5",
+    sun: 16,
+    back: ["#3c7f4c", "M0 54V40L9 22 18 40 28 16 39 42 50 20 60 40 72 26V54z"],
+    front: ["#1f5a35", "M0 54V48L12 34 24 50 38 32 52 50 64 36 72 46V54z"],
+  },
+  sea: {
+    sky: "#8fcbe0",
+    sun: 22,
+    back: ["#1e6f9c", "M0 30H72V54H0z"],
+    front: ["#12466e", "M0 42Q18 38 36 42T72 42V54H0z"],
+  },
+}[Astro.props.name];
+---
+
+<svg viewBox="0 0 72 54" aria-hidden="true">
+  <rect width="72" height="54" fill={art.sky}></rect>
+  <circle cx={art.sun} cy="14" r="6" fill="#fbe6ac"></circle>
+  <path fill={art.back[0]} d={art.back[1]}></path>
+  <path fill={art.front[0]} d={art.front[1]}></path>
+</svg>

@@ -1,0 +1,52 @@
+---
+import "../styles/page.css";
+
+import type { Copy } from "../i18n/copy";
+import { site } from "../site";
+
+interface Props {
+  copy: Pick<Copy, "lang" | "path" | "title" | "description">;
+  /** Not a page of its own: no canonical address, never indexed. */
+  error?: boolean;
+}
+
+const { copy, error = false } = Astro.props;
+const address = (path: string) => new URL(path, site.siteUrl ?? "").href;
+---
+
+<!doctype html>
+<html lang={copy.lang}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{copy.title}</title>
+    <meta name="description" content={copy.description} />
+    {(error || !site.release) && <meta name="robots" content="noindex" />}
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <meta name="theme-color" content="#8c1257" />
+    {
+      site.siteUrl && !error && (
+        <>
+          <link rel="canonical" href={address(copy.path)} />
+          <link rel="alternate" hreflang="en" href={address("/")} />
+          <link rel="alternate" hreflang="pl" href={address("/pl/")} />
+          <link rel="alternate" hreflang="x-default" href={address("/")} />
+          <meta property="og:type" content="website" />
+          <meta property="og:url" content={address(copy.path)} />
+          <meta property="og:title" content={copy.title} />
+          <meta property="og:description" content={copy.description} />
+          <meta property="og:image" content={address(`/og-${copy.lang}.png`)} />
+          <meta property="og:image:width" content="1200" />
+          <meta property="og:image:height" content="630" />
+          <meta name="twitter:card" content="summary_large_image" />
+        </>
+      )
+    }
+    <script is:inline>
+      document.documentElement.classList.add("js");
+    </script>
+  </head>
+  <body>
+    <slot />
+  </body>
+</html>

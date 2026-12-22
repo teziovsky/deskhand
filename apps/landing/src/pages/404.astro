@@ -1,0 +1,13 @@
+---
+import Base from "../layouts/Base.astro";
+
+const copy = { lang: "en", path: "/", title: "Page not found · Deskhand", description: "This page does not exist." } as const;
+---
+
+<Base copy={copy} error>
+  <main class="band missing">
+    <h1>There is no such page.</h1>
+    <p><a href="/">Go to Deskhand</a></p>
+    <p lang="pl">Nie ma takiej strony. <a href="/pl/">Przejdź do Deskhand</a></p>
+  </main>
+</Base>

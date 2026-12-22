@@ -1,0 +1,4 @@
+.astro/
+dist-sample/
+test-results/
+playwright-report/

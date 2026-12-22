@@ -1,0 +1,124 @@
+---
+import { type Copy, moduleIds } from "../i18n/copy";
+import { site } from "../site";
+import Icon from "./Icon.astro";
+import Wallpaper from "./Wallpaper.astro";
+
+interface Props {
+  copy: Copy;
+}
+
+const { copy } = Astro.props;
+const cask = site.release?.cask;
+const steps = copy.steps.map((step, index) => (cask && index === 0 ? `${step} ${copy.homebrew.step}` : step));
+---
+
+<section class="band" id="modules">
+  <div class="inner">
+    <h2>{copy.modulesTitle}</h2>
+    <p class="lead">{copy.modulesLead}</p>
+    <div class="module-list">
+      {
+        moduleIds.map((id) => {
+          const module = copy.modules[id];
+          return (
+            <div class="module">
+              <h3>
+                <span class={`tile ${id}`}>
+                  <Icon name={id} size={23} />
+                </span>
+                {module.name}
+              </h3>
+              <div>
+                <p>{module.first}</p>
+                <p>{module.second}</p>
+              </div>
+              <div class="keys">
+                {module.keys.map((key) => (
+                  <span class="key">{key}</span>
+                ))}
+              </div>
+            </div>
+          );
+        })
+      }
+    </div>
+  </div>
+</section>
+
+<section class="band raised" id="privacy">
+  <div class="inner split">
+    <div>
+      <h2>{copy.privacyTitle}</h2>
+      <p class="lead">{copy.privacyLead}</p>
+    </div>
+    <div class="permissions">
+      {
+        copy.permissions.map(({ name, text }) => (
+          <div>
+            <h3>{name}</h3>
+            <p>{text}</p>
+          </div>
+        ))
+      }
+    </div>
+  </div>
+</section>
+
+<section class="band" id="before">
+  <div class="inner">
+    <h2>{copy.beforeTitle}</h2>
+    <div class="facts">
+      {
+        copy.facts.map(({ title, text }) => (
+          <div>
+            <h3>{title}</h3>
+            <p>{text}</p>
+          </div>
+        ))
+      }
+    </div>
+  </div>
+</section>
+
+<section class="band install" id="install">
+  <Wallpaper id="install" height={520} transform="translate(500 -420) scale(13)" />
+  <div class="inner split">
+    <div>
+      <h2>{copy.installTitle}</h2>
+      <div class="buttons">
+        {
+          site.release ? (
+            <a class="button" href={site.release.downloadUrl}>
+              {copy.installButton(site.release.version)}
+            </a>
+          ) : (
+            <span class="button waiting">{copy.notYet}</span>
+          )
+        }
+      </div>
+      {
+        cask && (
+          <div class="homebrew">
+            <p id="homebrew">{copy.homebrew.label}</p>
+            <div class="command" role="group" aria-labelledby="homebrew">
+              <code data-command>brew install --cask {cask}</code>
+              <button type="button" class="js-only" data-copy data-copied={copy.homebrew.copied}>
+                {copy.homebrew.copy}
+              </button>
+            </div>
+            <span class="unseen" role="status" data-copy-status />
+          </div>
+        )
+      }
+      <p class="fine">{copy.installFine}{site.release && ` ${copy.notarized}`}</p>
+    </div>
+    <ol>
+      {steps.map((step) => <li>{step}</li>)}
+    </ol>
+  </div>
+</section>
+
+<script>
+  import "../scripts/copy-command";
+</script>

@@ -1,0 +1,8 @@
+---
+import { pointer, tiles } from "./mark";
+---
+
+<svg width="20" height="20" viewBox="10 10 80 80" fill="currentColor" aria-hidden="true">
+  <path d={pointer}></path>
+  {Object.values(tiles).map((d) => <path d={d} />)}
+</svg>

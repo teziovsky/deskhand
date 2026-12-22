@@ -1,0 +1,235 @@
+---
+import "../styles/desk.css";
+
+import { type Copy, moduleIds, pictureIds } from "../i18n/copy";
+import { site } from "../site";
+import Flag from "./Flag.astro";
+import Icon from "./Icon.astro";
+import Mark from "./Mark.astro";
+import Picture from "./Picture.astro";
+import Wallpaper from "./Wallpaper.astro";
+
+interface Props {
+  copy: Copy;
+}
+
+const { copy } = Astro.props;
+const { desk, hero, nav, other, pictures } = copy;
+const listing = Object.values(pictures)
+  .sort((a, b) => a.localeCompare(b, copy.lang))
+  .join("\n");
+/** In the order the switcher first lists them: the front one first. */
+const windows = [
+  { id: "terminal", title: desk.desktop, app: desk.terminal },
+  { id: "preview", title: pictures.mountains, app: desk.preview },
+  { id: "notes", title: desk.notesTitle, app: desk.notes },
+];
+---
+
+<div class="desk" data-desk>
+  <Wallpaper id="desk" height={956} transform="translate(60 -330) scale(15.5)" topLeft />
+
+  <nav class="bar" aria-label={nav.label}>
+    <a class="name" href="#top">Deskhand</a>
+    <a class="section" href="#modules">{nav.modules}</a>
+    <a class="section" href="#privacy">{nav.privacy}</a>
+    <a class="section" href="#before">{nav.before}</a>
+    <a class="section" href="#install">{nav.install}</a>
+    <a
+      class="language"
+      href={other.path}
+      lang={other.lang}
+      hreflang={other.lang}
+      aria-label={other.label}
+      title={other.label}><Flag language={other.lang} /></a
+    >
+    <button type="button" class="js-only" data-menu-button aria-label={nav.menu} aria-expanded="false" aria-controls="menu">
+      <Mark />
+    </button>
+  </nav>
+
+  <div class="menu window" id="menu" data-menu hidden>
+    <p class="plain" data-menu-empty>{desk.allOff}</p>
+    <div data-menu-for="displays" hidden>
+      <p class="heading">{desk.thisPage}</p>
+      <label class="slider">
+        {desk.brightness}
+        <input type="range" min="25" max="100" value="100" autocomplete="off" data-brightness />
+        <output data-brightness-value>100%</output>
+      </label>
+      <label class="item">
+        {desk.filter}
+        <input class="switch" type="checkbox" autocomplete="off" data-filter />
+      </label>
+      <label class="slider warm">
+        {desk.strength}
+        <input type="range" min="0" max="100" value="50" autocomplete="off" aria-label={desk.filterStrength} data-strength />
+        <output data-strength-value>50%</output>
+      </label>
+    </div>
+    <div data-menu-for="layouts" hidden>
+      <p class="heading">{desk.arrange}</p>
+      <button type="button" class="item" data-menu-arrange>{desk.layout}<span aria-hidden="true">⌃⌥⇧⌘0</span></button>
+    </div>
+    <div data-menu-for="shelf" hidden>
+      <button type="button" class="item" data-menu-shelf data-show={desk.showShelf} data-hide={desk.hideShelf}>{desk.hideShelf}</button>
+    </div>
+  </div>
+
+  <div class="notch" data-notch aria-hidden="true"><Icon name="drop" size={26} /></div>
+
+  <div class="hero">
+    <h1>{hero.title}</h1>
+    <p class="lead">{hero.lead}</p>
+    <div class="buttons">
+      {
+        site.release ? (
+          <a class="button" href="#install">
+            {hero.download}
+          </a>
+        ) : (
+          <span class="button waiting">{copy.notYet}</span>
+        )
+      }
+      {
+        site.repoUrl && (
+          <a class="button second" href={site.repoUrl}>
+            {hero.source}
+          </a>
+        )
+      }
+    </div>
+    <p class="fine">{hero.fine}</p>
+  </div>
+
+  <section class="modules window" aria-label={desk.label}>
+    <div class="titlebar"><i></i><i></i><i></i>{desk.modules}</div>
+    <p class="intro js-only">{desk.intro}</p>
+    {
+      moduleIds.map((id) => {
+        const module = copy.modules[id];
+        return (
+          <div class="row" data-module={id}>
+            <label for={`switch-${id}`}>
+              <span class={`tile ${id}`}>
+                <Icon name={id} size={18} />
+              </span>
+              <span class="words">
+                <b id={`name-${id}`}>{module.name}</b>
+                <small class="without-js">{module.summary}</small>
+                <small class="when-off">{desk.off}</small>
+                <small class="when-on desktop">{module.hint}</small>
+                <small class="when-on phone">{module.phone}</small>
+              </span>
+            </label>
+            {module.action && (
+              <button type="button" class="action" data-action data-start={module.action.start} data-back={module.action.back} hidden>
+                {module.action.start}
+              </button>
+            )}
+            <input
+              class="switch js-only"
+              type="checkbox"
+              id={`switch-${id}`}
+              aria-labelledby={`name-${id}`}
+              autocomplete="off"
+              data-switch
+            />
+          </div>
+        );
+      })
+    }
+  </section>
+
+  <div class="files" data-files>
+    {
+      pictureIds.map((id) => (
+        <button type="button" class="file" data-file={id}>
+          <Picture name={id} />
+          {pictures[id]}
+        </button>
+      ))
+    }
+  </div>
+
+  <div class="stage" data-stage>
+    <div class="app window" data-window="notes" role="group" aria-label={desk.notes}>
+      <div class="titlebar"><i></i><i></i><i></i>{desk.notes}</div>
+      <div class="text" data-notes tabindex="0" role="region" aria-label={desk.notesTitle}>
+        <b>{desk.notesTitle}</b>
+        {desk.notesItems.map((item) => <div>{item}</div>)}
+      </div>
+    </div>
+    <div class="app window" data-window="preview" role="group" aria-label={desk.preview}>
+      <div class="titlebar"><i></i><i></i><i></i>{pictures.mountains}</div>
+      <svg class="picture" viewBox="0 0 480 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <rect width="480" height="300" fill="#f6a97e"></rect>
+        <rect y="150" width="480" height="150" fill="#f0c39a"></rect>
+        <circle cx="340" cy="92" r="32" fill="#fff0c4"></circle>
+        <path d="M0 230 90 150 170 205 260 120 360 210 420 170 480 215V300H0z" fill="#a8718f"></path>
+        <path d="M0 300 130 170 215 260 300 165 480 300z" fill="#5c4379"></path>
+        <path d="M130 170 215 260 190 300H120zM300 165 480 300H330z" fill="#48346a"></path>
+      </svg>
+    </div>
+    <div class="app window" data-window="terminal" role="group" aria-label={desk.terminal}>
+      <div class="titlebar"><i></i><i></i><i></i>{desk.terminal}</div>
+      <pre class="text" set:text={`~ % ls Desktop\n${listing}\n~ %`} />
+    </div>
+  </div>
+
+  <aside class="shelf-panel window" data-shelf aria-label={desk.shelf}>
+    <b>{desk.shelf}</b>
+    <p data-shelf-empty>{desk.dropHere}</p>
+    <div class="parked" data-parked>
+      {
+        pictureIds.map((id) => (
+          <button type="button" class="thumb" data-thumb={id} aria-label={`${desk.removeFromShelf} ${pictures[id]}`} hidden>
+            <Picture name={id} />
+            {pictures[id]}
+          </button>
+        ))
+      }
+    </div>
+    <template data-file-thumb>
+      <button type="button" class="thumb" data-thumb aria-label={desk.removeFromShelf}>
+        <svg class="document" viewBox="0 0 72 54" aria-hidden="true">
+          <path d="M21 3h20l11 11v37H21z" fill="#fff"></path>
+          <path d="M41 3v11h11z" fill="#c9c9d2"></path>
+          <path d="M27 23h19M27 30h19M27 37h12" fill="none" stroke="#a9a9b4" stroke-width="2"></path>
+        </svg>
+        <span data-name></span>
+      </button>
+    </template>
+    <button type="button" class="action" data-clear hidden>{desk.clearShelf}</button>
+  </aside>
+
+  <div role="status">
+    <div class="hud" data-hud hidden>
+      <Icon name="layouts" size={34} />
+      <b>{desk.arranged}</b>
+      <span>{desk.arrangedDetail}</span>
+    </div>
+  </div>
+
+  <div class="switcher-panel" data-switcher role="dialog" aria-label={desk.switcher} hidden>
+    <p class="heading">{desk.switcherTitle}</p>
+    <div data-switcher-list>
+      {
+        windows.map(({ id, title, app }) => (
+          <button type="button" data-pick={id}>
+            {title}
+            <span>{app}</span>
+          </button>
+        ))
+      }
+    </div>
+    <p class="help desktop">{desk.switcherHelp}</p>
+  </div>
+</div>
+
+<div class="overlay warmth" data-warmth hidden></div>
+<div class="overlay dim" data-dim hidden></div>
+
+<script>
+  import "../scripts/desk";
+</script>

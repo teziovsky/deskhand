@@ -1,0 +1,8 @@
+# apps/landing is the only pnpm package. apps/mac is a Swift package, so pnpm skips it.
+packages:
+  - apps/*
+
+allowBuilds:
+  esbuild: true
+  sharp: true
+  workerd: true

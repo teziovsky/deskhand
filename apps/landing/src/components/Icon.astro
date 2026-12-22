@@ -1,0 +1,30 @@
+---
+import type { ModuleId } from "../i18n/copy";
+
+interface Props {
+  name: ModuleId | "drop";
+  size: number;
+}
+
+const { name, size } = Astro.props;
+const paths: Record<Props["name"], string> = {
+  mouse: "M12 3a6 6 0 0 0-6 6v6a6 6 0 0 0 12 0V9a6 6 0 0 0-6-6zM12 7v3",
+  displays: "M3 4.5h18v12H3zM9 20h6M12 16.5V20",
+  shelf: "M3 13v5a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-5h-5l-1.5 2.5h-5L8 13H3zM3 13l3-8h12l3 8",
+  switcher: "M3 8h12v11H3zM7 8V4.5h14V15h-6",
+  layouts: "M3 4.5h8v6H3zM3 13.5h8v6H3zM14 4.5h7v15h-7z",
+  drop: "M3 13v5a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-5h-5l-1.5 2.5h-5L8 13H3zM12 3v7M9 7.5l3 3 3-3",
+};
+---
+
+<svg
+  width={size}
+  height={size}
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.8"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  aria-hidden="true"><path d={paths[name]}></path></svg
+>

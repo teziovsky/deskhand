@@ -1,0 +1,13 @@
+// Cloudflare static hosting. A push to main deploys it: docs/HANDOFF.md.
+{
+  "name": "deskhand",
+  "compatibility_date": "2026-12-01",
+  // Only the domain below: no workers.dev copy of the page.
+  "workers_dev": false,
+  "preview_urls": false,
+  "routes": [{ "pattern": "deskhand.jakubsoboczynski.pl", "custom_domain": true }],
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "404-page"
+  }
+}

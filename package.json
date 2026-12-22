@@ -1,0 +1,38 @@
+{
+  "name": "deskhand",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Mouse, displays, shelf, window switcher and layouts in one macOS menu bar app",
+  "license": "MIT",
+  "author": "teziovsky",
+  "scripts": {
+    "open": "open apps/mac/Package.swift",
+    "swift:build": "swift build --package-path apps/mac",
+    "swift:clean": "swift package --package-path apps/mac clean && rm -rf apps/mac/.build",
+    "clean": "rm -rf apps/mac/build apps/mac/dist",
+    "build": "bash apps/mac/scripts/build-app.sh debug",
+    "clean:build": "pnpm run clean && pnpm run build",
+    "build:production": "bash apps/mac/scripts/build-app.sh release",
+    "quit": "osascript -e 'tell application id \"com.teziovsky.deskhand\" to quit' || true",
+    "run": "pnpm run build && pnpm run quit && sleep 1 && open 'apps/mac/build/Deskhand.app'",
+    "lint": "cd apps/mac && swiftlint lint",
+    "lint:fix": "cd apps/mac && swiftlint --fix && swiftlint lint",
+    "test": "swift test --package-path apps/mac",
+    "release": "node scripts/release.mts",
+    "release:test": "node --test scripts/release-files.test.mts",
+    "install:app": "bash apps/mac/scripts/install-to-applications.sh",
+    "install:open": "bash apps/mac/scripts/install-to-applications.sh --open",
+    "landing:dev": "pnpm --filter @deskhand/landing dev",
+    "landing:build": "pnpm --filter @deskhand/landing build",
+    "landing:test": "pnpm --filter @deskhand/landing test",
+    "landing:ci:build": "pnpm --filter @deskhand/landing build:deploy",
+    "landing:ci:deploy": "pnpm --filter @deskhand/landing exec wrangler deploy"
+  },
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "11.18.0",
+      "onFail": "download"
+    }
+  }
+}

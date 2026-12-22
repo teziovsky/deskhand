@@ -1,0 +1,32 @@
+---
+import type { Copy } from "../i18n/copy";
+import Base from "../layouts/Base.astro";
+import { site } from "../site";
+import Desk from "./Desk.astro";
+import Sections from "./Sections.astro";
+
+interface Props {
+  copy: Copy;
+}
+
+const { copy } = Astro.props;
+---
+
+<Base copy={copy}>
+  <main id="top">
+    <Desk copy={copy} />
+    <Sections copy={copy} />
+  </main>
+  <footer>
+    <div class="inner">
+      <p>{copy.credits}</p>
+      {
+        site.repoUrl && (
+          <p>
+            <a href={site.repoUrl}>GitHub</a> · <a href={`${site.repoUrl}/blob/main/LICENSE`}>{copy.licence}</a>
+          </p>
+        )
+      }
+    </div>
+  </footer>
+</Base>

@@ -1,0 +1,29 @@
+{
+  "name": "@deskhand/landing",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "check": "astro check",
+    "build": "astro build",
+    "build:deploy": "node scripts/check-downloads.ts && astro check && astro build",
+    "build:sample": "LANDING_SAMPLE=1 astro build --outDir dist-sample",
+    "preview": "astro preview",
+    "og": "node scripts/og-images.ts",
+    "test": "astro check && astro build && pnpm run build:sample && playwright test"
+  },
+  "dependencies": {
+    "@astrojs/sitemap": "^3.7.7",
+    "astro": "^7.4.14"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.12",
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "1.65.2",
+    "@types/node": "^24.0.0",
+    "playwright-core": "1.65.2",
+    "typescript": "6.0.3",
+    "wrangler": "^4.176.0"
+  }
+}
