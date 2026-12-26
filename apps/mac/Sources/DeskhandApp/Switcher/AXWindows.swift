@@ -59,8 +59,12 @@ nonisolated enum AXWindows {
         value(window, kAXTitleAttribute) as? String ?? ""
     }
 
+    static func subrole(_ window: AXUIElement) -> String? {
+        value(window, kAXSubroleAttribute) as? String
+    }
+
     static func isStandard(_ window: AXUIElement) -> Bool {
-        (value(window, kAXSubroleAttribute) as? String) == kAXStandardWindowSubrole
+        subrole(window) == kAXStandardWindowSubrole
     }
 
     static func isMinimized(_ window: AXUIElement) -> Bool {

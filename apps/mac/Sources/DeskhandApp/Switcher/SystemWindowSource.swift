@@ -155,38 +155,50 @@ final class WindowCatalog {
         }
     }
 
-    /// AeroSpace's list plus process ids, what is on screen, the screen, and live titles and tabs for windows
-    /// on screen (the only ones whose tabs matter for folding).
+    /// AeroSpace also lists an app's floating panels (a notch island, a handle at the screen edge): not windows to
+    /// switch to. A window without a known subrole stays.
+    nonisolated static func withoutPanels(
+        _ windows: [SwitcherWindow], subroles: [UInt32: String]
+    ) -> [SwitcherWindow] {
+        windows.filter { window in
+            guard let subrole = subroles[window.id] else { return true }
+            return subrole != kAXFloatingWindowSubrole && subrole != kAXSystemFloatingWindowSubrole
+        }
+    }
+
+    /// AeroSpace's list without panels, plus process ids, what is on screen, the screen, and live titles and tabs
+    /// for windows on screen (the only ones whose tabs matter for folding).
     nonisolated private static func enrich(
         _ listed: [SwitcherWindow], onScreen: [UInt32: OnScreenWindows.Info], apps: [RunningApp]
     ) -> [SwitcherWindow] {
         let byBundle = Dictionary(apps.map { ($0.bundleID, $0) }, uniquingKeysWith: { first, _ in first })
         var elements: [pid_t: [UInt32: AXUIElement]] = [:]
-        return listed.map { window in
+        var subroles: [UInt32: String] = [:]
+        let rows = listed.map { window in
             var window = window
             let app = byBundle[window.bundleID]
-            if let info = onScreen[window.id] {
-                window.pid = info.pid
-                window.isOnScreen = true
-                window.screenID = OnScreenWindows.screenID(for: info.bounds)
-                if elements[info.pid] == nil {
-                    elements[info.pid] = Dictionary(
-                        AXWindows.windows(pid: info.pid).compactMap { element in
-                            AXWindows.windowID(element).map { ($0, element) }
-                        }, uniquingKeysWith: { first, _ in first })
-                }
-                if let element = elements[info.pid]?[window.id] {
-                    let title = AXWindows.title(element)
-                    if !title.isEmpty { window.title = title }
-                    window.tabCount = AXWindows.tabCount(element)
-                }
-            } else {
-                window.pid = app?.pid ?? 0
-                window.isOnScreen = false
-            }
+            let info = onScreen[window.id]
+            window.pid = info?.pid ?? app?.pid ?? 0
+            window.isOnScreen = info != nil
+            window.screenID = info.flatMap { OnScreenWindows.screenID(for: $0.bounds) }
             window.appHidden = app?.isHidden ?? false
+            // Panels float above the normal layer, so `onScreen` lacks them: windows it lacks are asked about too.
+            if window.pid != 0, elements[window.pid] == nil {
+                elements[window.pid] = Dictionary(
+                    AXWindows.windows(pid: window.pid).compactMap { element in
+                        AXWindows.windowID(element).map { ($0, element) }
+                    }, uniquingKeysWith: { first, _ in first })
+            }
+            guard let element = elements[window.pid]?[window.id] else { return window }
+            subroles[window.id] = AXWindows.subrole(element)
+            if info != nil {
+                let title = AXWindows.title(element)
+                if !title.isEmpty { window.title = title }
+                window.tabCount = AXWindows.tabCount(element)
+            }
             return window
         }
+        return withoutPanels(rows, subroles: subroles)
     }
 
     /// Without AeroSpace: every standard window Accessibility reports; "visible desktops" means on screen.
