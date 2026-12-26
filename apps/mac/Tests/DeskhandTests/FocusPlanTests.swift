@@ -54,3 +54,31 @@ import DeskhandCore
         #expect(rows.first?.title == "project")
     }
 }
+
+@Suite struct PanelWindowsTests {
+    private func row(_ id: UInt32) -> SwitcherWindow {
+        SwitcherWindow(id: id, pid: 7, bundleID: "bot", appName: "Bot", title: "Bot", desktop: "C1",
+                       desktopVisible: true, isOnScreen: true)
+    }
+
+    /// AeroSpace lists an app's floating panels (a notch island, an edge handle) as windows: they are not rows.
+    @Test func floatingPanelsAreLeftOut() {
+        let rows = WindowCatalog.withoutPanels([row(1), row(2), row(3)], subroles: [
+            1: "AXStandardWindow", 2: "AXFloatingWindow", 3: "AXSystemFloatingWindow"
+        ])
+        #expect(rows.map(\.id) == [1])
+    }
+
+    /// Dialogs stay, and so does a window Accessibility says nothing about (a slow app, another Space).
+    @Test func dialogsAndUnknownWindowsStay() {
+        let rows = WindowCatalog.withoutPanels([row(1), row(2), row(3)], subroles: [
+            1: "AXDialog", 2: "AXUnknown"
+        ])
+        #expect(rows.map(\.id) == [1, 2, 3])
+    }
+
+    /// With only panels listed the app has no rows, so its minimized windows are looked up.
+    @Test func appWithOnlyPanelsHasNoRows() {
+        #expect(WindowCatalog.withoutPanels([row(2)], subroles: [2: "AXFloatingWindow"]).isEmpty)
+    }
+}
