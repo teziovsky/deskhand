@@ -135,13 +135,13 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "The language change applies after restart."
+            "value": "The language changes after you restart Deskhand."
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zmiana języka zadziała po ponownym uruchomieniu."
+            "value": "Język zmieni się po ponownym uruchomieniu Deskhand."
           }
         }
       }
@@ -237,7 +237,7 @@
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "połączona"
+            "value": "połączono"
           }
         }
       }
@@ -253,7 +253,7 @@
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "niepołączona"
+            "value": "brak połączenia"
           }
         }
       }
@@ -503,13 +503,13 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Accessibility permission is not granted."
+            "value": "Allow Accessibility in General."
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brak uprawnienia Dostępność."
+            "value": "Zezwól na Dostępność w sekcji Ogólne."
           }
         }
       }
@@ -615,13 +615,13 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Scroll handling is not running"
+            "value": "Deskhand can’t control scrolling"
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Obsługa przewijania nie działa"
+            "value": "Deskhand nie steruje przewijaniem"
           }
         }
       }
@@ -631,13 +631,13 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "The event tap could not be created."
+            "value": "macOS did not give the app access to scroll events."
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie udało się utworzyć przechwytywania zdarzeń."
+            "value": "macOS nie dał aplikacji dostępu do zdarzeń przewijania."
           }
         }
       }
@@ -647,13 +647,13 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "The settings file is invalid; the current settings were kept."
+            "value": "The settings file is invalid. Your current settings stay in use."
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Plik ustawień jest nieprawidłowy; zachowano bieżące ustawienia."
+            "value": "Plik ustawień jest nieprawidłowy. Nadal działają bieżące ustawienia."
           }
         }
       }
@@ -663,13 +663,13 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "The settings file is invalid; the current settings were kept. It was moved to %@."
+            "value": "The settings file is invalid. Your current settings stay in use. The invalid file is now at %@."
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Plik ustawień jest nieprawidłowy; zachowano bieżące ustawienia. Przeniesiono go do %@."
+            "value": "Plik ustawień jest nieprawidłowy. Nadal działają bieżące ustawienia. Nieprawidłowy plik przeniesiono do %@."
           }
         }
       }
@@ -679,13 +679,13 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "The settings file was invalid, so the defaults are in use."
+            "value": "The settings file was invalid, so Deskhand uses the default settings."
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Plik ustawień był nieprawidłowy, więc używane są ustawienia domyślne."
+            "value": "Plik ustawień był nieprawidłowy, więc działają ustawienia domyślne."
           }
         }
       }
@@ -695,13 +695,13 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "The settings file was invalid, so the defaults are in use. It was kept as %@."
+            "value": "The settings file was invalid, so Deskhand uses the default settings. The old file is at %@."
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Plik ustawień był nieprawidłowy, więc używane są ustawienia domyślne. Zachowano go jako %@."
+            "value": "Plik ustawień był nieprawidłowy, więc działają ustawienia domyślne. Poprzedni plik jest w %@."
           }
         }
       }
@@ -781,7 +781,7 @@
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "⌥ Opcja"
+            "value": "⌥ Option"
           }
         }
       }
@@ -791,7 +791,7 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Grant Accessibility…"
+            "value": "Allow Accessibility…"
           }
         },
         "pl": {
@@ -855,7 +855,7 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Grant Access…"
+            "value": "Allow Access…"
           }
         },
         "pl": {
@@ -887,13 +887,13 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Flip the switch next to the app. This window closes by itself when it is done."
+            "value": "Turn on the switch next to the app. This window then closes by itself."
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Włącz przełącznik obok aplikacji. To okno zamknie się samo, gdy będzie po wszystkim."
+            "value": "Włącz przełącznik obok aplikacji. To okno zamknie się wtedy samo."
           }
         }
       }
@@ -941,7 +941,7 @@
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Czekam na zgodę…"
+            "value": "Oczekiwanie na zgodę…"
           }
         }
       }
@@ -967,7 +967,7 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "You're all set"
+            "value": "You’re all set"
           }
         },
         "pl": {
@@ -1111,13 +1111,13 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reveal"
+            "value": "Show in Finder"
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pokaż"
+            "value": "Pokaż w Finderze"
           }
         }
       }
@@ -1583,13 +1583,13 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Locked: stays on the shelf after dragging out. ⌥-click locks or unlocks all."
+            "value": "Locked: stays on the shelf when you drag it out. ⌥-click locks or unlocks everything."
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zablokowane: zostaje na Półce po wyciągnięciu. ⌥-klik blokuje lub odblokowuje wszystko."
+            "value": "Zablokowane: po wyciągnięciu zostaje na Półce. ⌥-klik blokuje lub odblokowuje wszystko."
           }
         }
       }
@@ -1973,7 +1973,7 @@
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pliki pod ręką, gdy przeciągasz je między aplikacjami."
+            "value": "Miej pliki pod ręką, gdy przeciągasz je między aplikacjami."
           }
         }
       }
@@ -2079,13 +2079,13 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Assign the key to “Add Selected Files to Shelf” in Keyboard Shortcuts › Services."
+            "value": "Set a shortcut for “Add Selected Files to Shelf” in Keyboard Shortcuts › Services."
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przypisz klawisze do „Dodaj zaznaczone pliki do Półki” w Skróty klawiszowe › Usługi."
+            "value": "Ustaw skrót do „Dodaj zaznaczone pliki do Półki” w sekcji Skróty klawiszowe › Usługi."
           }
         }
       }
@@ -2095,13 +2095,13 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Locked items stay when the shelf is cleared."
+            "value": "Locked items stay when you clear the shelf."
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zablokowane rzeczy zostają po wyczyszczeniu Półki."
+            "value": "Zablokowane elementy zostają po wyczyszczeniu Półki."
           }
         }
       }
@@ -2143,13 +2143,13 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "This shortcut is used by another app or by macOS."
+            "value": "Another app or macOS already uses this shortcut. Choose a different one."
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ten skrót jest zajęty przez inną aplikację albo macOS."
+            "value": "Tego skrótu używa już inna aplikacja albo macOS. Wybierz inny."
           }
         }
       }
@@ -2159,13 +2159,13 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "The shelf file was damaged, so the shelf started empty."
+            "value": "The shelf file was damaged, so the shelf is now empty."
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Plik Półki był uszkodzony, więc Półka zaczęła pusta."
+            "value": "Plik Półki był uszkodzony, więc Półka jest teraz pusta."
           }
         }
       }
@@ -2175,13 +2175,13 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "The shelf file was damaged, so the shelf started empty. It was kept as %@."
+            "value": "The shelf file was damaged, so the shelf is now empty. The damaged file is at %@."
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Plik Półki był uszkodzony, więc Półka zaczęła pusta. Zachowano go jako %@."
+            "value": "Plik Półki był uszkodzony, więc Półka jest teraz pusta. Uszkodzony plik jest w %@."
           }
         }
       }
@@ -2207,13 +2207,13 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Hold fn while dragging to show or hide the shelf for that drag."
+            "value": "Hold fn while dragging to show or hide the shelf just this once."
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przytrzymaj fn podczas przeciągania, żeby pokazać lub ukryć Półkę dla tego przeciągnięcia."
+            "value": "Przytrzymaj fn podczas przeciągania, żeby jednorazowo pokazać lub ukryć Półkę."
           }
         }
       }
@@ -2341,7 +2341,7 @@
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sprężyste wyskoczenie"
+            "value": "Sprężyste"
           }
         }
       }
@@ -2357,7 +2357,7 @@
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pojawienie z uniesieniem"
+            "value": "Z uniesieniem"
           }
         }
       }
@@ -2373,7 +2373,7 @@
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wyrośnięcie od kursora"
+            "value": "Od wskaźnika"
           }
         }
       }
@@ -2437,7 +2437,7 @@
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gdy kursor dotknie krawędzi"
+            "value": "Gdy wskaźnik zbliży się do krawędzi"
           }
         }
       }
@@ -2453,7 +2453,7 @@
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przy kursorze"
+            "value": "Przy wskaźniku"
           }
         }
       }
@@ -2549,7 +2549,7 @@
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "%1$@ przełączył się na nowy tryb. Wróci do poprzedniego za %2$lld s, chyba że go zachowasz."
+            "value": "%1$@ działa w nowym trybie. Jeśli go nie zachowasz, za %2$lld s wróci poprzedni."
           }
         }
       }
@@ -2591,13 +2591,13 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "The display did not accept this mode."
+            "value": "The display did not accept this mode. Choose another one."
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ekran nie przyjął tego trybu."
+            "value": "Ekran nie przyjął tego trybu. Wybierz inny."
           }
         }
       }
@@ -2607,13 +2607,13 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "The monitor did not take the brightness change."
+            "value": "Could not change the brightness of the monitor."
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Monitor nie przyjął zmiany jasności."
+            "value": "Nie udało się zmienić jasności monitora."
           }
         }
       }
@@ -2623,13 +2623,13 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "The display did not take the brightness change."
+            "value": "Could not change the brightness of the display."
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ekran nie przyjął zmiany jasności."
+            "value": "Nie udało się zmienić jasności ekranu."
           }
         }
       }
@@ -2783,7 +2783,7 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Undo a mode change I don’t confirm after"
+            "value": "Undo an unconfirmed mode change after"
           }
         },
         "pl": {
@@ -2821,7 +2821,7 @@
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ekran pod kursorem"
+            "value": "Ekran pod wskaźnikiem"
           }
         }
       }
@@ -2837,7 +2837,7 @@
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Klawisze jasności sterują"
+            "value": "Klawisze jasności zmieniają"
           }
         }
       }
@@ -2959,13 +2959,13 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Off: switches to the matching 16:10 mode and the notch area stays black."
+            "value": "When off, the display uses the matching 16:10 mode and the area beside the notch stays black."
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wyłączone: przełącza na odpowiedni tryb 16:10, a obszar notcha zostaje czarny."
+            "value": "Po wyłączeniu ekran przechodzi na odpowiedni tryb 16:10, a obszar obok notcha jest czarny."
           }
         }
       }
@@ -2981,7 +2981,7 @@
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Preset"
+            "value": "Ustawienie wstępne"
           }
         }
       }
@@ -2997,7 +2997,7 @@
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Preset ekranu Apple"
+            "value": "Ustawienie wstępne Apple"
           }
         }
       }
@@ -3087,13 +3087,13 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Keep or undo the mode of %@ first."
+            "value": "Keep or revert the new mode of %@ first."
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Najpierw zachowaj lub cofnij tryb ekranu %@."
+            "value": "Najpierw zachowaj lub cofnij nowy tryb ekranu %@."
           }
         }
       }
@@ -3125,7 +3125,7 @@
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie udało się przywrócić poprzedniego trybu. Próbuję ponownie."
+            "value": "Nie udało się przywrócić poprzedniego trybu. Trwa kolejna próba."
           }
         }
       }
@@ -3141,7 +3141,7 @@
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ekran nie przełączył się na ten preset."
+            "value": "Ekran nie przełączył się na to ustawienie wstępne."
           }
         }
       }
@@ -3349,7 +3349,7 @@
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Usuń z półki"
+            "value": "Usuń z Półki"
           }
         }
       }
@@ -3359,13 +3359,13 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lock: keep it on the shelf after dragging out. ⌥-click locks all."
+            "value": "Lock: keep it on the shelf when you drag it out. ⌥-click locks everything."
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zablokuj: zostanie na półce po przeciągnięciu. ⌥-klik blokuje wszystkie."
+            "value": "Zablokuj: po wyciągnięciu zostanie na Półce. ⌥-klik blokuje wszystko."
           }
         }
       }
@@ -3455,13 +3455,13 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Position with files"
+            "value": "Position when it has files"
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Położenie z plikami"
+            "value": "Położenie, gdy ma pliki"
           }
         }
       }
@@ -3471,13 +3471,13 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Empty, the shelf opens next to the pointer."
+            "value": "An empty shelf opens next to the pointer."
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pusta półka otwiera się przy kursorze."
+            "value": "Pusta Półka otwiera się przy wskaźniku."
           }
         }
       }
@@ -3583,13 +3583,13 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "The notch is on MacBooks that have one."
+            "value": "Dropping on the notch works on MacBooks that have one."
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notch jest w MacBookach, które go mają."
+            "value": "Upuszczanie na notch działa na MacBookach, które go mają."
           }
         }
       }
@@ -3695,13 +3695,13 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Like Finder: moved on the same disk, copied to another; ⌘ moves, ⌥ copies."
+            "value": "Like Finder: files move on the same disk and copy to another one. ⌘ always moves, ⌥ always copies."
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jak Finder: na tym samym dysku przenosi, na inny kopiuje; ⌘ przenosi, ⌥ kopiuje."
+            "value": "Jak Finder: na tym samym dysku przenosi, na inny kopiuje. ⌘ zawsze przenosi, ⌥ zawsze kopiuje."
           }
         }
       }
@@ -3717,7 +3717,7 @@
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Chowaj pustą półkę, gdy kursor z niej zjedzie"
+            "value": "Chowaj pustą Półkę, gdy wskaźnik z niej zjedzie"
           }
         }
       }
@@ -3733,7 +3733,7 @@
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Upuszczanie na ikonę w menu barze"
+            "value": "Upuszczanie na ikonę w pasku menu"
           }
         }
       }
@@ -3775,13 +3775,13 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Follow the pointer to other screens"
+            "value": "Follow the pointer to other displays"
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przechodź za kursorem na inne ekrany"
+            "value": "Przechodź za wskaźnikiem na inne ekrany"
           }
         }
       }
@@ -3791,13 +3791,13 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Off: the shelf stays on the screen with the menu bar."
+            "value": "When off, the shelf stays on the display with the menu bar."
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wyłączone: półka zostaje na ekranie z paskiem menu."
+            "value": "Po wyłączeniu Półka zostaje na ekranie z paskiem menu."
           }
         }
       }
@@ -3823,13 +3823,13 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Drag the floating shelf to an edge; pull its header away to float it again."
+            "value": "Drag the floating shelf to an edge to dock it. Pull its header away to float it again."
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przeciągnij pływającą półkę do krawędzi; odciągnij nagłówek, aby znów pływała."
+            "value": "Przeciągnij pływającą Półkę do krawędzi, żeby ją przypiąć. Odciągnij nagłówek, żeby znów pływała."
           }
         }
       }
@@ -3855,13 +3855,13 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Off: the keys work as macOS has them."
+            "value": "When off, the keys work as they do in macOS."
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wyłączone: klawisze działają tak jak w macOS."
+            "value": "Po wyłączeniu klawisze działają tak jak w macOS."
           }
         }
       }
@@ -3871,13 +3871,13 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Show displays in the menu bar menu"
+            "value": "Show displays in the Deskhand menu"
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pokazuj ekrany w menu w menu barze"
+            "value": "Pokazuj ekrany w menu Deskhand"
           }
         }
       }
@@ -3893,7 +3893,7 @@
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Menu bar"
+            "value": "Pasek menu"
           }
         }
       }
@@ -3903,13 +3903,13 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brightness, modes and the blue light filter, under the icon."
+            "value": "Brightness, modes and the blue light filter, under the menu bar icon."
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jasność, tryby i filtr światła niebieskiego pod ikoną."
+            "value": "Jasność, tryby i filtr światła niebieskiego, pod ikoną w pasku menu."
           }
         }
       }
@@ -3967,13 +3967,13 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Load them (the app restarts to apply them) or replace them with the current settings?"
+            "value": "You can load them, and Deskhand restarts to apply them. Or you can replace them with your current settings."
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wczytać je (aplikacja uruchomi się ponownie, żeby je zastosować) czy zastąpić obecnymi ustawieniami?"
+            "value": "Możesz je wczytać, a Deskhand uruchomi się ponownie, żeby je zastosować. Możesz też zastąpić je bieżącymi ustawieniami."
           }
         }
       }
@@ -3983,13 +3983,13 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Load"
+            "value": "Load and Restart"
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wczytaj"
+            "value": "Wczytaj i uruchom ponownie"
           }
         }
       }
@@ -4021,7 +4021,7 @@
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lokalizacja"
+            "value": "Folder"
           }
         }
       }
@@ -4053,7 +4053,7 @@
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Domyślna"
+            "value": "Użyj domyślnego"
           }
         }
       }
@@ -4069,7 +4069,7 @@
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zmień lokalizację…"
+            "value": "Zmień folder…"
           }
         }
       }
@@ -4079,13 +4079,13 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "The settings file in iCloud could not be downloaded."
+            "value": "The settings file in iCloud could not be downloaded. Try again later."
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie udało się pobrać pliku ustawień z iCloud."
+            "value": "Nie udało się pobrać pliku ustawień z iCloud. Spróbuj ponownie później."
           }
         }
       }
@@ -4095,13 +4095,13 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "The settings file there is invalid; nothing was changed."
+            "value": "The settings file in this folder is invalid. Nothing was changed. Choose another folder."
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Plik ustawień w tym folderze jest nieprawidłowy; nic nie zmieniono."
+            "value": "Plik ustawień w tym folderze jest nieprawidłowy. Nic nie zmieniono. Wybierz inny folder."
           }
         }
       }
@@ -4111,13 +4111,13 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "The settings folder %@ is unavailable, so the default settings file is in use until the next launch."
+            "value": "The settings folder %@ is unavailable. Deskhand uses the default settings file until the next launch."
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Folder ustawień %@ jest niedostępny, więc do następnego uruchomienia używany jest domyślny plik ustawień."
+            "value": "Folder ustawień %@ jest niedostępny. Do następnego uruchomienia Deskhand używa domyślnego pliku ustawień."
           }
         }
       }
@@ -4143,13 +4143,13 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "If you saved settings here before, iCloud may still be syncing them; wait and try again. Otherwise save the current settings here."
+            "value": "If you saved settings here before, iCloud may still be syncing them. Wait and try again. Otherwise save your current settings here."
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jeśli ustawienia były tu już zapisane, iCloud może je jeszcze synchronizować; poczekaj i spróbuj ponownie. W przeciwnym razie zapisz tu obecne ustawienia."
+            "value": "Jeśli ustawienia były tu już zapisane, iCloud może je jeszcze synchronizować. Poczekaj i spróbuj ponownie. W przeciwnym razie zapisz tu bieżące ustawienia."
           }
         }
       }
@@ -4223,13 +4223,13 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Off: devices keep their macOS settings and trackpad gestures do nothing. Your profiles stay as they are."
+            "value": "While this module is off, devices use their macOS settings and trackpad gestures do nothing. Your profiles stay as they are."
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wyłączona: urządzenia mają ustawienia z macOS, a gesty gładzika nic nie robią. Profile zostają bez zmian."
+            "value": "Gdy Mysz jest wyłączona, urządzenia działają z ustawieniami macOS, a gesty gładzika nic nie robią. Profile zostają bez zmian."
           }
         }
       }
@@ -4239,13 +4239,13 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Off: brightness keys go back to macOS, the blue light filter stops and displays leave the menu. Your settings stay as they are."
+            "value": "While this module is off, macOS handles the brightness keys, the blue light filter is off and the menu does not show displays. Your settings stay as they are."
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wyłączone: klawisze jasności wracają do macOS, filtr światła niebieskiego się wyłącza, a ekrany znikają z menu. Ustawienia zostają bez zmian."
+            "value": "Gdy Ekrany są wyłączone, klawisze jasności obsługuje macOS, filtr światła niebieskiego nie działa, a w menu nie ma ekranów. Ustawienia zostają bez zmian."
           }
         }
       }
@@ -4255,13 +4255,13 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Off: no panel, no shortcut, no screen edge, no drops on the menu bar icon or the notch. Your items and the settings below stay as they are."
+            "value": "While the shelf is off, it does not appear or react to its shortcut, the screen edge, or drops on the menu bar icon or the notch. Your items and settings stay as they are."
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wyłączona: bez panelu, skrótu, krawędzi ekranu i upuszczania na ikonę w menu barze lub notch. Zawartość i ustawienia poniżej zostają bez zmian."
+            "value": "Gdy Półka jest wyłączona, nie pokazuje się i nie reaguje na skrót, krawędź ekranu ani upuszczanie na ikonę w pasku menu lub notch. Zawartość i ustawienia zostają bez zmian."
           }
         }
       }
@@ -4303,13 +4303,13 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "A module that is off stops completely: devices get their macOS values back, its shortcuts go back to macOS, and its items leave the menu bar menu. Turning it on again picks up the same settings."
+            "value": "A module you turn off stops completely. Devices get their macOS settings back, its shortcuts go back to macOS and its items leave the menu. When you turn it on again, it has the same settings."
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wyłączony moduł przestaje działać: urządzenia wracają do wartości z macOS, jego skróty wracają do macOS, a jego pozycje znikają z menu w menu barze. Po włączeniu działa z tymi samymi ustawieniami."
+            "value": "Wyłączony moduł przestaje działać. Urządzenia wracają do ustawień macOS, skróty modułu wracają do macOS, a jego pozycje znikają z menu. Po ponownym włączeniu moduł ma te same ustawienia."
           }
         }
       }
@@ -4319,13 +4319,13 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "The shelf is switched off."
+            "value": "The shelf is off. Turn it on in Deskhand settings."
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Półka jest wyłączona."
+            "value": "Półka jest wyłączona. Włącz ją w ustawieniach Deskhand."
           }
         }
       }
@@ -4367,13 +4367,13 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Feel"
+            "value": "Sensitivity"
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Odczucie"
+            "value": "Czułość"
           }
         }
       }
@@ -4581,7 +4581,7 @@
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Test"
+            "value": "Wypróbuj"
           }
         }
       }
@@ -4639,13 +4639,13 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Both would run. Turn it off in System Settings › Trackpad › More Gestures."
+            "value": "Both actions would run. Turn off the macOS gesture in System Settings › Trackpad › More Gestures."
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wykonają się obie akcje. Wyłącz gest w Ustawieniach systemowych › Gładzik › Więcej gestów."
+            "value": "Wykonają się obie akcje. Wyłącz gest macOS w Ustawieniach systemowych › Gładzik › Więcej gestów."
           }
         }
       }
@@ -4677,7 +4677,7 @@
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "przełączanie Spaces i aplikacji na pełnym ekranie"
+            "value": "przełączanie przestrzeni i aplikacji na pełnym ekranie"
           }
         }
       }
@@ -4725,7 +4725,7 @@
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "App Exposé"
+            "value": "Exposé aplikacji"
           }
         }
       }
@@ -4751,13 +4751,13 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "⌘⇥, ⌘⌥⇥ and ⌘` are handled here"
+            "value": "Switch between windows with ⌘⇥, ⌘⌥⇥ and ⌘`"
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tu obsługiwane są ⌘⇥, ⌘⌥⇥ i ⌘`"
+            "value": "Przełączanie okien skrótami ⌘⇥, ⌘⌥⇥ i ⌘`"
           }
         }
       }
@@ -4767,13 +4767,13 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Off: ⌘⇥ and ⌘` go back to macOS and swipes that open the switcher do nothing. Your shortcuts and rules stay as they are."
+            "value": "While the switcher is off, macOS handles ⌘⇥ and ⌘`, and swipes that open the switcher do nothing. Your shortcuts and rules stay as they are."
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wyłączony: ⌘⇥ i ⌘` wracają do macOS, a przesunięcia otwierające przełącznik nic nie robią. Skróty i reguły zostają bez zmian."
+            "value": "Gdy przełącznik okien jest wyłączony, ⌘⇥ i ⌘` obsługuje macOS, a przesunięcia otwierające przełącznik nic nie robią. Skróty i reguły zostają bez zmian."
           }
         }
       }
@@ -4853,7 +4853,7 @@
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "/ – szukaj"
+            "value": "Szukaj: /"
           }
         }
       }
@@ -5071,13 +5071,13 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "A tap of ⌘⇥ goes to the previous window without showing the list"
+            "value": "Tap ⌘⇥ to go to the previous window without showing the list"
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Krótkie ⌘⇥ przełącza na poprzednie okno bez pokazywania listy"
+            "value": "Krótkie naciśnięcie ⌘⇥ przełącza na poprzednie okno bez pokazywania listy"
           }
         }
       }
@@ -5157,7 +5157,7 @@
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wszystkie desktopy"
+            "value": "Wszystkie biurka"
           }
         }
       }
@@ -5167,7 +5167,7 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "All screens"
+            "value": "All displays"
           }
         },
         "pl": {
@@ -5221,7 +5221,7 @@
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Już używany do pokazywania półki."
+            "value": "Już używany do pokazywania Półki."
           }
         }
       }
@@ -5317,7 +5317,7 @@
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Według desktopu"
+            "value": "Według biurka"
           }
         }
       }
@@ -5349,7 +5349,7 @@
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Numer desktopu przy każdym oknie"
+            "value": "Numer biurka przy każdym oknie"
           }
         }
       }
@@ -5365,7 +5365,7 @@
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Desktopy"
+            "value": "Biurka"
           }
         }
       }
@@ -5381,7 +5381,7 @@
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Polecenie fokusu"
+            "value": "Polecenie przejścia do okna"
           }
         }
       }
@@ -5391,13 +5391,13 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fold tabs into one window"
+            "value": "Show tabs as one window"
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zwijaj karty w jedno okno"
+            "value": "Pokazuj karty jako jedno okno"
           }
         }
       }
@@ -5407,13 +5407,13 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "For a window on another workspace; {id} is the window"
+            "value": "Runs for a window on another workspace. {id} stands for the window."
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dla okna z innego workspace'u; {id} to okno"
+            "value": "Działa dla okna z innego workspace'u. {id} oznacza okno."
           }
         }
       }
@@ -5455,13 +5455,13 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Hold the modifiers and press the key again to move"
+            "value": "Hold the modifiers and press the key again to go to the next window"
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Trzymaj modyfikatory i naciskaj klawisz, aby przesuwać"
+            "value": "Trzymaj klawisze modyfikujące i naciskaj klawisz, żeby przejść do kolejnego okna"
           }
         }
       }
@@ -5471,7 +5471,7 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Look"
+            "value": "Appearance"
           }
         },
         "pl": {
@@ -5487,7 +5487,7 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Main screen"
+            "value": "Main display"
           }
         },
         "pl": {
@@ -5519,13 +5519,13 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Native macOS tabs (e.g. Ghostty) show once, with a tab count"
+            "value": "Native macOS tabs (e.g. in Ghostty) appear once, with a tab count"
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Karty macOS (np. Ghostty) widać raz, z liczbą kart"
+            "value": "Karty macOS (np. w Ghostty) widać raz, z liczbą kart"
           }
         }
       }
@@ -5535,13 +5535,13 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Needed for thumbnails. Until then they show app icons."
+            "value": "Needed for window thumbnails. Without it you see app icons."
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Potrzebne do miniatur. Do tego czasu widać ikony aplikacji."
+            "value": "Potrzebne do miniatur okien. Bez tego widać ikony aplikacji."
           }
         }
       }
@@ -5567,13 +5567,13 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Not running: windows come from macOS Spaces."
+            "value": "AeroSpace is not running, so Deskhand uses macOS Spaces."
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie działa: okna pochodzą ze Spaces macOS."
+            "value": "AeroSpace nie działa, więc Deskhand używa przestrzeni macOS."
           }
         }
       }
@@ -5647,13 +5647,13 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Running. When it quits, macOS Spaces are used instead."
+            "value": "AeroSpace is running. When it quits, Deskhand uses macOS Spaces."
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Działa. Gdy się zamknie, używane są Spaces macOS."
+            "value": "AeroSpace działa. Gdy się zamknie, Deskhand użyje przestrzeni macOS."
           }
         }
       }
@@ -5679,7 +5679,7 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Screen with the active window"
+            "value": "Display with the active window"
           }
         },
         "pl": {
@@ -5695,7 +5695,7 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Screen with the pointer"
+            "value": "Display with the pointer"
           }
         },
         "pl": {
@@ -5711,7 +5711,7 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Screens"
+            "value": "Displays"
           }
         },
         "pl": {
@@ -5765,7 +5765,7 @@
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pokazuj w kolejności"
+            "value": "Pokazuj w zwykłej kolejności"
           }
         }
       }
@@ -5781,7 +5781,7 @@
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pokazuj na"
+            "value": "Gdzie pokazywać"
           }
         }
       }
@@ -5845,7 +5845,7 @@
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Widoczne desktopy"
+            "value": "Widoczne biurka"
           }
         }
       }
@@ -5903,13 +5903,13 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "⇧ with any shortcut goes backwards."
+            "value": "Add ⇧ to any shortcut to go backwards."
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "⇧ z dowolnym skrótem cofa."
+            "value": "Dodaj ⇧ do dowolnego skrótu, żeby przechodzić wstecz."
           }
         }
       }
@@ -5919,13 +5919,13 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Switch between windows, desktop by desktop, instead of between apps."
+            "value": "Switch between windows instead of apps, desktop by desktop."
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przełączaj okna, desktop po desktopie, zamiast aplikacji."
+            "value": "Przełączaj okna zamiast aplikacji, biurko po biurku."
           }
         }
       }
@@ -5935,13 +5935,13 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Some shortcuts could not be registered: macOS or another app uses them."
+            "value": "Some shortcuts don’t work because macOS or another app uses them. Choose different ones."
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie udało się zarejestrować niektórych skrótów: używa ich macOS albo inna aplikacja."
+            "value": "Niektóre skróty nie działają, bo używa ich macOS albo inna aplikacja. Wybierz inne."
           }
         }
       }
@@ -6037,7 +6037,7 @@
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ustawiaj okna aplikacji na miejsce jednym skrótem"
+            "value": "Przywracaj okna na miejsce jednym skrótem"
           }
         }
       }
@@ -6047,13 +6047,13 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Off: layout shortcuts go back to macOS and layouts leave the menu. Your layouts stay as they are."
+            "value": "While this module is off, layout shortcuts go back to macOS and the menu does not show layouts. Your layouts stay as they are."
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wyłączone: skróty układów wracają do macOS, a układy znikają z menu. Twoje układy zostają bez zmian."
+            "value": "Gdy Układy są wyłączone, ich skróty wracają do macOS, a w menu nie ma układów. Same układy zostają bez zmian."
           }
         }
       }
@@ -6085,7 +6085,7 @@
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "%@ nie ma wariantu dla tych monitorów"
+            "value": "%@ nie ma wariantu dla tych ekranów"
           }
         }
       }
@@ -6149,7 +6149,7 @@
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Otwieram %@…"
+            "value": "Otwieranie: %@…"
           }
         }
       }
@@ -6159,13 +6159,13 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Arranging once they open"
+            "value": "They move into place once they open"
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ułożę je, gdy się otworzą"
+            "value": "Ułożą się, gdy się otworzą"
           }
         }
       }
@@ -6191,7 +6191,7 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld windows get their place when you open their workspace"
+            "value": "Windows waiting for their workspace: %lld (they move into place when you open it)"
           }
         },
         "pl": {
@@ -6261,7 +6261,7 @@
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Używany już przez przełącznik okien („%@”)."
+            "value": "Już używany przez przełącznik okien („%@”)."
           }
         }
       }
@@ -6309,7 +6309,7 @@
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ustaw okna tak, jak chcesz, potem dodaj układ i zapisz je. Każdy układ ma własny skrót i po jednym wariancie na zestaw monitorów."
+            "value": "Ustaw okna tak, jak chcesz, potem dodaj układ i zapisz je. Każdy układ ma własny skrót i po jednym wariancie na zestaw ekranów."
           }
         }
       }
@@ -6341,7 +6341,7 @@
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Używa wariantu dla monitorów podłączonych w chwili naciśnięcia"
+            "value": "Używa wariantu dla ekranów podłączonych w chwili naciśnięcia"
           }
         }
       }
@@ -6511,13 +6511,13 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Use the closest variant (same count)"
+            "value": "Use the closest variant (same number of displays)"
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Użyj najbliższego wariantu (ta sama liczba)"
+            "value": "Użyj najbliższego wariantu (tyle samo ekranów)"
           }
         }
       }
@@ -6527,13 +6527,13 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Do nothing and tell me"
+            "value": "Do nothing and show a message"
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nic nie rób i powiedz mi"
+            "value": "Nic nie rób i pokaż komunikat"
           }
         }
       }
@@ -6549,7 +6549,7 @@
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brak wariantu dla podłączonych monitorów"
+            "value": "Brak wariantu dla podłączonych ekranów"
           }
         }
       }
@@ -6719,13 +6719,13 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Capture for %@"
+            "value": "Capture windows for %@"
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zapis dla: %@"
+            "value": "Zapisz okna dla zestawu %@"
           }
         }
       }
@@ -6735,7 +6735,7 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Found %lld apps with windows. Keep the ones this layout should place. Windows on other workspaces keep their size and only get their workspace back."
+            "value": "Found %lld apps with windows. Leave on the ones this layout should arrange. Windows on other workspaces keep their size and only go back to their workspace."
           }
         },
         "pl": {
@@ -6751,13 +6751,13 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Round sizes to full screen / halves"
+            "value": "Round sizes to full screen or half"
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zaokrąglaj rozmiary do pełnego ekranu / połówek"
+            "value": "Zaokrąglaj rozmiary do pełnego ekranu lub połowy"
           }
         }
       }
@@ -6975,13 +6975,13 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "The settings file could not be read, so the defaults are in use. Nothing is saved until Reload reads it."
+            "value": "The settings file could not be read, so Deskhand uses the default settings. Changes are not saved until you click Reload and the file loads."
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie udało się odczytać pliku ustawień, więc używane są ustawienia domyślne. Nic nie jest zapisywane, dopóki „Wczytaj ponownie” go nie odczyta."
+            "value": "Nie udało się odczytać pliku ustawień, więc działają ustawienia domyślne. Zmiany nie są zapisywane, dopóki nie klikniesz „Wczytaj ponownie” i plik się nie wczyta."
           }
         }
       }
@@ -6991,13 +6991,13 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "The settings file was missing; the current settings were written to it again."
+            "value": "The settings file was missing. Deskhand saved your current settings to a new one."
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brakowało pliku ustawień; bieżące ustawienia zostały do niego zapisane ponownie."
+            "value": "Brakowało pliku ustawień. Deskhand zapisał bieżące ustawienia w nowym pliku."
           }
         }
       }
@@ -7007,13 +7007,13 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "The settings file could not be read; the current settings were kept."
+            "value": "The settings file could not be read. Your current settings stay in use."
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie udało się odczytać pliku ustawień; zachowano bieżące ustawienia."
+            "value": "Nie udało się odczytać pliku ustawień. Nadal działają bieżące ustawienia."
           }
         }
       }
@@ -7023,13 +7023,13 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Some values in the settings file were invalid and were replaced by defaults: %@."
+            "value": "Some values in the settings file were invalid, so Deskhand replaced them with the defaults: %@."
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Niektóre wartości w pliku ustawień były nieprawidłowe i zostały zastąpione domyślnymi: %@."
+            "value": "Niektóre wartości w pliku ustawień były nieprawidłowe, więc Deskhand zastąpił je domyślnymi: %@."
           }
         }
       }
@@ -7039,13 +7039,13 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "The file as it was is kept as %@."
+            "value": "The original file is at %@."
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Plik w poprzedniej postaci zachowano jako %@."
+            "value": "Poprzednia wersja pliku jest w %@."
           }
         }
       }
@@ -7055,13 +7055,13 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "the settings file could not be read, so it is not overwritten"
+            "value": "the settings file could not be read, so Deskhand does not overwrite it"
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "nie udało się odczytać pliku ustawień, więc nie jest on nadpisywany"
+            "value": "nie udało się odczytać pliku ustawień, więc Deskhand go nie nadpisuje"
           }
         }
       }
@@ -7077,7 +7077,7 @@
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dodaj podłączone monitory"
+            "value": "Dodaj podłączone ekrany"
           }
         }
       }
@@ -7151,13 +7151,13 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Connect these displays to capture."
+            "value": "Connect these displays to capture their windows."
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Podłącz te monitory, żeby przechwycić okna."
+            "value": "Podłącz te ekrany, żeby zapisać okna."
           }
         }
       }
@@ -7189,7 +7189,7 @@
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zestaw monitorów"
+            "value": "Zestaw ekranów"
           }
         }
       }
@@ -7205,7 +7205,7 @@
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zestawy monitorów"
+            "value": "Zestawy ekranów"
           }
         }
       }
@@ -7237,7 +7237,7 @@
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Układy, które stracą wariant dla tych monitorów: %lld."
+            "value": "Układy, które stracą wariant dla tych ekranów: %lld."
           }
         }
       }
@@ -7333,7 +7333,7 @@
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Okna tak, jak stoją teraz."
+            "value": "Okna tak, jak są teraz ustawione."
           }
         }
       }
@@ -7343,13 +7343,13 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Until then the shortcut does nothing on these displays."
+            "value": "Until you set them, the shortcut does nothing on these displays."
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Do tego czasu skrót nic nie robi na tych monitorach."
+            "value": "Dopóki ich nie ustawisz, skrót nic nie robi na tych ekranach."
           }
         }
       }
@@ -7359,13 +7359,13 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Until then the shortcut uses the closest variant on these displays."
+            "value": "Until you set them, the shortcut uses the closest variant on these displays."
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Do tego czasu skrót używa na tych monitorach najbliższego wariantu."
+            "value": "Dopóki ich nie ustawisz, skrót używa na tych ekranach najbliższego wariantu."
           }
         }
       }
@@ -7381,7 +7381,7 @@
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zestaw %@ jest już na liście. Podłącz inne monitory, żeby dodać ich zestaw."
+            "value": "Zestaw %@ jest już na liście. Podłącz inne ekrany, żeby dodać ich zestaw."
           }
         }
       }
@@ -7599,13 +7599,13 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Only its display and workspace; the window keeps its own size"
+            "value": "Sets only the display and workspace. The window keeps its size."
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tylko monitor i workspace; okno zachowuje swój rozmiar"
+            "value": "Ustala tylko ekran i workspace. Okno zachowuje swój rozmiar."
           }
         }
       }
@@ -7743,13 +7743,13 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Apps that any layout places on it on this display move to the new name."
+            "value": "The name also changes in every layout that uses this workspace on this display."
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aplikacje, które jakikolwiek układ stawia na nim na tym monitorze, przechodzą na nową nazwę."
+            "value": "Nazwa zmieni się też we wszystkich układach, które używają tego workspace'u na tym ekranie."
           }
         }
       }
@@ -7887,13 +7887,13 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Click a cell to put the app on that workspace, then click it again to choose its place. “Any” keeps the workspace its window is on."
+            "value": "Click a cell to put the app on that workspace. Click it again to choose its place. “Any” leaves the window on its current workspace."
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kliknij komórkę, żeby postawić aplikację na tym workspace'ie, a potem kliknij ją jeszcze raz, żeby wybrać miejsce. „Dowolny” zostawia okno na workspace'ie, na którym jest."
+            "value": "Kliknij komórkę, żeby umieścić aplikację na tym workspace'ie. Kliknij ją jeszcze raz, żeby wybrać miejsce. „Dowolny” zostawia okno na jego obecnym workspace'ie."
           }
         }
       }
@@ -7909,7 +7909,7 @@
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Podłącz monitor, żeby ustawić ten układ."
+            "value": "Podłącz ekran, żeby ustawić ten układ."
           }
         }
       }
@@ -7941,7 +7941,7 @@
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kopiuj z innych monitorów (aplikacje bez swojego monitora trafią na pierwszy)"
+            "value": "Kopiuj z innych ekranów (aplikacje bez swojego ekranu trafią na pierwszy)"
           }
         }
       }
@@ -7957,7 +7957,7 @@
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kopiuj z tych samych monitorów"
+            "value": "Kopiuj z tych samych ekranów"
           }
         }
       }
@@ -7973,7 +7973,7 @@
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Każdy zestaw monitorów ma własne miejsca."
+            "value": "Każdy zestaw ekranów ma własne miejsca."
           }
         }
       }
@@ -7989,7 +7989,7 @@
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wypełnij z"
+            "value": "Wypełnij"
           }
         }
       }
@@ -7999,13 +7999,13 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gets this display and place, and stays on whichever workspace it is on."
+            "value": "The app gets this display and place, and stays on its current workspace."
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dostaje ten monitor i miejsce, a zostaje na workspace'ie, na którym jest."
+            "value": "Aplikacja trafia na ten ekran i miejsce, a zostaje na obecnym workspace'ie."
           }
         }
       }
@@ -8079,13 +8079,13 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Not pinned: the app gets its display and place, and keeps the workspace it is on"
+            "value": "Not pinned: the app gets its display and place, and stays on its current workspace"
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nieprzypięta: aplikacja dostaje monitor i miejsce, a zostaje na swoim workspace'ie"
+            "value": "Nieprzypięta: aplikacja trafia na swój ekran i miejsce, a zostaje na obecnym workspace'ie"
           }
         }
       }
@@ -8095,13 +8095,13 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "On a row: ← → move it, Space opens if closed, Return its place, Delete removes it"
+            "value": "In a row: ← → move, Space toggles “Open if closed”, Return opens the place, Delete removes"
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Na wierszu: ← → przesuwa, Spacja otwiera, gdy zamknięta, Return miejsce, Delete usuwa"
+            "value": "W wierszu: ← → przesuwa, Spacja przełącza „Otwórz, gdy zamknięta”, Return otwiera miejsce, Delete usuwa"
           }
         }
       }
@@ -8245,7 +8245,7 @@
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Postaw %1$@ na %2$@"
+            "value": "Umieść %1$@ na %2$@"
           }
         }
       }

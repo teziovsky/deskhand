@@ -5,9 +5,9 @@ export const pl: Copy = {
   path: "/pl/",
   title: "Deskhand: pomocna dłoń na Twoim biurku",
   description:
-    "Mysz, ekrany, półka na pliki, przełącznik okien i układy okien w jednej darmowej aplikacji w pasku menu macOS. Wypróbuj na tej stronie.",
+    "Mysz, ekrany, półka na pliki, przełącznik okien i układy okien w jednej darmowej aplikacji w pasku menu macOS. Możesz ją wypróbować na tej stronie.",
   nav: {
-    label: "Główna",
+    label: "Nawigacja główna",
     modules: "Moduły",
     privacy: "Prywatność",
     before: "Zanim zainstalujesz",
@@ -41,7 +41,7 @@ export const pl: Copy = {
     shelf: "Półka",
     dropHere: "Upuść pliki tutaj",
     clearShelf: "Wyczyść Półkę",
-    removeFromShelf: "Usuń z półki:",
+    removeFromShelf: "Usuń z Półki:",
     arranged: "Ułożono: Praca",
     arrangedDetail: "3 okna, 1 ekran",
     switcher: "Przełącznik okien",
@@ -75,12 +75,12 @@ export const pl: Copy = {
     mouse: {
       name: "Mysz",
       summary: "Przewijanie, wskaźnik i gesty gładzika",
-      hint: "Przewiń Notatki, potem przytrzymaj ⌥: pójdzie szybciej.",
+      hint: "Przewiń Notatki. Z ⌥ przewiniesz szybciej.",
       phone: "Tu potrzebna jest mysz. Sprawdź na Macu.",
       first:
         "Osobny profil dla każdego urządzenia: prędkość wskaźnika, wyłączone przyspieszenie, odwrócone albo liniowe przewijanie kółkiem.",
       second:
-        "Wybierz klawisz, który przyspiesza przewijanie albo zmienia je na poziome. Przesunięcia trzema i czterema palcami uruchamiają polecenie, skrót albo przełącznik okien.",
+        "Wybierz klawisz, który przyspiesza przewijanie albo zmienia je na poziome. Przesunięcie trzema lub czterema palcami może uruchomić polecenie, nacisnąć skrót albo otworzyć przełącznik okien.",
       keys: ["Twój klawisz + kółko"],
     },
     displays: {
@@ -89,15 +89,15 @@ export const pl: Copy = {
       hint: "Przyciemnij albo ociepl tę stronę.",
       phone: "Przyciemnij albo ociepl tę stronę.",
       action: { start: "Otwórz menu", back: "Zamknij menu" },
-      first: "Prawdziwa regulacja jasności ekranu wbudowanego i zewnętrznych monitorów, razem albo osobno.",
+      first: "Sprzętowa regulacja jasności ekranu wbudowanego i zewnętrznych monitorów, razem albo osobno.",
       second:
-        "Filtr światła niebieskiego, presety ekranu Apple i krótka lista trybów. Nowy tryb sam się cofa, jeśli go nie potwierdzisz.",
+        "Filtr światła niebieskiego, ustawienia wstępne ekranu Apple i krótka lista trybów. Nowy tryb sam się cofa, jeśli go nie potwierdzisz.",
       keys: ["Klawisze jasności"],
     },
     shelf: {
       name: "Półka",
       summary: "Miejsce na pliki i tekst w trakcie przeciągania",
-      hint: "Upuść obrazek na notch albo na półkę.",
+      hint: "Upuść obrazek na notch albo na Półkę.",
       phone: "Dotknij obrazka, żeby go odłożyć.",
       first: "Odłóż pliki, tekst, obrazy i linki w trakcie przeciągania, a potem wyjmij je gdzie indziej.",
       second: "Pływa albo przypina się do krawędzi ekranu. Pliki możesz też upuścić na notch i na ikonę w pasku menu.",
@@ -110,23 +110,23 @@ export const pl: Copy = {
       phone: "Wybierz okno z listy.",
       action: { start: "Przełącz", back: "Przełącz" },
       first: "Przełączaj okna zamiast aplikacji, na liście albo z miniaturami.",
-      second: "Szukaj, zamykaj, minimalizuj i kończ aplikacje z listy. Wyklucz te, których nie chcesz tam widzieć.",
+      second: "Na liście możesz szukać okien, zamykać je i minimalizować, a także kończyć aplikacje. Wyklucz te, których nie chcesz tam widzieć.",
       keys: ["⌘ ⇥", "⌘ ⌥ ⇥", "⌘ `"],
     },
     layouts: {
       name: "Układy",
-      summary: "Ustawiaj okna aplikacji na miejsce jednym skrótem",
+      summary: "Przywracaj okna na miejsce jednym skrótem",
       hint: "Ustawia okna na miejsce.",
       phone: "Ustawia okna na miejsce.",
       action: { start: "Ułóż", back: "Rozrzuć" },
       first: "Ustaw okna ręcznie, zapisz je i przywracaj jednym skrótem.",
-      second: "Każdy zestaw monitorów ma własny układ.",
+      second: "Każdy zestaw ekranów ma własny układ.",
       keys: ["Twój skrót"],
     },
   },
   modulesTitle: "Włącz jeden moduł albo wszystkie pięć.",
   modulesLead:
-    "Wcześniej działały u mnie cztery narzędzia, a z każdego potrzebny był tylko kawałek. Deskhand to te kawałki w jednym miejscu. Wyłączony moduł zatrzymuje się całkowicie i zachowuje ustawienia.",
+    "Wcześniej działały u mnie cztery narzędzia, a z każdego przydawała mi się tylko część. Deskhand zbiera te części w jednym miejscu. Wyłączony moduł przestaje działać, ale zachowuje ustawienia.",
   privacyTitle: "Twoje dane zostają u Ciebie.",
   privacyLead:
     "Deskhand niczego nie zbiera. Łączy się z siecią tylko po to, żeby sprawdzić, czy jest nowa wersja, i tylko za Twoją zgodą. Ustawienia i zawartość półki zostają w folderze na Twoim Macu. Ta strona też nie ma analityki.",
@@ -144,23 +144,23 @@ export const pl: Copy = {
   facts: [
     {
       title: "Sprawdzony na jednym biurku",
-      text: "Deskhand powstał jako narzędzie na własny użytek. U Ciebie coś może nie zadziałać, a zgłoszenie pomoże.",
+      text: "Deskhand powstał jako narzędzie na własny użytek. U Ciebie coś może nie zadziałać. Jeśli tak się stanie, zgłoś to.",
     },
     {
       title: "Używa prywatnych API macOS",
-      text: "Gdy aktualizacja macOS któreś usunie, zniknie ta funkcja, a nie cała aplikacja. Dlatego też Deskhand nie może trafić do Mac App Store.",
+      text: "Jeśli aktualizacja macOS któreś usunie, przestanie działać funkcja, która z niego korzysta. Reszta aplikacji będzie działać. Także dlatego Deskhand nie może trafić do Mac App Store.",
     },
     {
       title: "Przejmuje ⌘⇥",
       text: "Tylko gdy przełącznik okien jest włączony. Po wymuszonym zamknięciu aplikacji ⌘⇥ nie działa, dopóki nie otworzysz Deskhand ponownie.",
     },
     {
-      title: "Nie każdy monitor słucha",
-      text: "Jasność zewnętrznych ekranów idzie przez DDC/CI. Niektóre monitory to ignorują, a niektóre huby i przejściówki blokują.",
+      title: "Nie na każdym monitorze zmienisz jasność",
+      text: "Deskhand steruje zewnętrznymi monitorami przez DDC/CI. Niektóre monitory to ignorują, a niektóre huby i przejściówki to blokują.",
     },
     {
-      title: "Jedno narzędzie do jednej rzeczy",
-      text: "Najpierw wyłącz inne aplikacje do myszy i jasności. Dwie naraz przeszkadzają sobie nawzajem.",
+      title: "Najpierw wyłącz podobne aplikacje",
+      text: "Jeśli inna aplikacja steruje myszą albo jasnością, wyłącz ją. Dwie naraz przeszkadzają sobie nawzajem.",
     },
     {
       title: "Pyta, zanim coś zaktualizuje",
