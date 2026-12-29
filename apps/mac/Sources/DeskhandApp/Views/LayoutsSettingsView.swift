@@ -353,7 +353,7 @@ private struct LayoutDetailSections: View {
     }
 }
 
-/// The name as the page's title, the shortcut under it; Arrange Now and "•••" (Delete Layout…) on the right.
+/// The name as the page's title, the shortcut under it; Arrange Now and the trash button on the right.
 private struct LayoutHeader: View {
     let model: LayoutsSettingsModel
     let layout: WindowLayout
@@ -387,41 +387,17 @@ private struct LayoutHeader: View {
             }
             .buttonStyle(.borderedProminent)
             .disabled(layout.variants.isEmpty)
-            // A plain bordered button with its own menu: a SwiftUI Menu here was either 13 pt tall (an image label)
-            // or lost its dots (an image inside its title).
-            Button(action: showMore) {
-                Text(Image(systemName: "ellipsis"))
+            // The image inside a Text keeps the button as tall as Arrange Now.
+            Button(role: .destructive) { confirmDelete = true } label: {
+                Text(Image(systemName: "trash"))
             }
             .buttonStyle(.bordered)
-            .help(Text("More", bundle: .module))
-            .accessibilityLabel(Text("More", bundle: .module))
+            .destructiveButton()
+            .help(Text("Delete Layout…", bundle: .module))
+            .accessibilityLabel(Text("Delete Layout…", bundle: .module))
         }
         .padding(.vertical, 4)
     }
-
-    /// The "•••" menu under the pointer, as AppKit draws menus. `popUp` returns once the menu closes, so the
-    /// target lives long enough.
-    private func showMore() {
-        let target = MenuTarget { confirmDelete = true }
-        let menu = NSMenu()
-        let item = NSMenuItem(
-            title: String(localized: "Delete Layout…", bundle: .module), action: #selector(MenuTarget.run),
-            keyEquivalent: "")
-        item.target = target
-        menu.addItem(item)
-        guard let event = NSApp.currentEvent, let view = event.window?.contentView else { return }
-        menu.popUp(positioning: nil, at: view.convert(event.locationInWindow, from: nil), in: view)
-        withExtendedLifetime(target) {}
-    }
-}
-
-/// Runs a closure for a menu item.
-private final class MenuTarget: NSObject {
-    private let handler: () -> Void
-
-    init(_ handler: @escaping () -> Void) { self.handler = handler }
-
-    @objc func run() { handler() }
 }
 
 /// One card per set of displays: how the displays stand, their names, connected now, how many apps.

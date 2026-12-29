@@ -8042,22 +8042,6 @@
         }
       }
     },
-    "More": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "More"
-          }
-        },
-        "pl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Więcej"
-          }
-        }
-      }
-    },
     "No apps yet. Click a cell to add a running app.": {
       "localizations": {
         "en": {
