@@ -6511,13 +6511,13 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Use the closest variant (same number of displays)"
+            "value": "Use the closest (same number of displays)"
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Użyj najbliższego wariantu (tyle samo ekranów)"
+            "value": "Użyj najbliższego (tyle samo ekranów)"
           }
         }
       }
