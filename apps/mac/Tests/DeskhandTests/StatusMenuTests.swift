@@ -17,7 +17,7 @@ final class StatusMenuTests {
     @Test func menuWithoutPermissionStartsWithGrantItem() {
         controller.update(needsAttention: true)
         #expect(controller.menuTitles == [
-            "Grant Accessibility…", "-", "Show Shelf", "-", "Settings…", "Quit Deskhand"
+            "Allow Accessibility…", "-", "Show Shelf", "-", "Settings…", "Quit Deskhand"
         ])
         #expect(controller.attentionDotIsVisible)
     }
@@ -78,7 +78,7 @@ final class StatusMenuTests {
 
     @Test func nativeItemsHaveIcons() {
         controller.update(needsAttention: true)
-        for title in ["Grant Accessibility…", "Show Shelf", "Settings…", "Quit Deskhand"] {
+        for title in ["Allow Accessibility…", "Show Shelf", "Settings…", "Quit Deskhand"] {
             #expect(controller.menuItem(titled: title)?.image != nil, "\(title)")
         }
     }

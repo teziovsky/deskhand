@@ -70,6 +70,6 @@ final class ScrollTapStatus {
         case .accessibilityNotGranted: String(localized: "Accessibility permission is not granted.", bundle: .module)
         case .tapCreationFailed: String(localized: "The event tap could not be created.", bundle: .module)
         }
-        return String(localized: "Scroll handling is not running", bundle: .module) + " — " + detail
+        return String(localized: "Scroll handling is not running", bundle: .module) + ". " + detail
     }
 }

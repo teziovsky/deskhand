@@ -541,7 +541,7 @@ private struct CopyMenuItems: View {
             Button {
                 model.copy(from: source)
             } label: {
-                Text(verbatim: "\(source.layoutName) — \(source.setTitle)")
+                Text(verbatim: "\(source.layoutName) · \(source.setTitle)")
                 Text("Apps: \(source.appCount)", bundle: .module)
             }
         }

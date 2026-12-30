@@ -89,12 +89,12 @@ Until you allow it or click **Check Now**, it makes no network connections. Sett
 ## Good to know
 
 - **It uses private macOS APIs** for display brightness, display modes, pointer settings and ⌘⇥. They are looked up at
-  run time, so when a macOS update removes one, that feature goes missing rather than the whole app. This is also why
-  Deskhand cannot be on the Mac App Store.
+  run time. If a macOS update removes one, the feature that needs it stops working and the rest of the app still works.
+  This is also why Deskhand cannot be on the Mac App Store.
 - **⌘⇥ belongs to Deskhand while the Window Switcher is on.** It goes back to macOS when you turn the module off or quit.
   If the app is force-quit, ⌘⇥ stays off until you open Deskhand again.
 - Not every monitor accepts brightness over DDC/CI, and some hubs and adapters block it.
-- Switch off other apps that do the same job (a second mouse or brightness tool): two at once fight each other.
+- Turn off similar apps first. If another app controls your mouse or brightness, the two get in each other's way.
 
 ## AeroSpace
 

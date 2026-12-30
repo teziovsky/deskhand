@@ -79,7 +79,7 @@ export const en: Copy = {
       phone: "This one needs a mouse. Try it on your Mac.",
       first: "A profile for each device: pointer speed, acceleration off, reversed or linear wheel scrolling.",
       second:
-        "Pick a key that speeds up scrolling or turns it sideways. Three- and four-finger trackpad swipes run a command, press a shortcut or open the switcher.",
+        "Pick a key that speeds up scrolling or turns it sideways. Three- and four-finger trackpad swipes can run a command, press a shortcut or open the switcher.",
       keys: ["Your key + scroll"],
     },
     displays: {
@@ -88,7 +88,7 @@ export const en: Copy = {
       hint: "Dim or warm this page.",
       phone: "Dim or warm this page.",
       action: { start: "Open Menu", back: "Close Menu" },
-      first: "Real brightness control for the built-in display and external monitors, linked or separate.",
+      first: "Hardware brightness for the built-in display and external monitors, linked or separate.",
       second:
         "A blue light filter, Apple’s display presets and a short list of modes. A new mode goes back by itself unless you confirm it.",
       keys: ["Brightness keys"],
@@ -143,23 +143,23 @@ export const en: Copy = {
   facts: [
     {
       title: "It is tested on one desk",
-      text: "Deskhand started as a personal tool. Something may break on yours, and a report helps.",
+      text: "Deskhand started as a personal tool. Something may break on yours. If it does, please report it.",
     },
     {
       title: "It uses private macOS APIs",
-      text: "When a macOS update removes one, that feature goes missing, not the whole app. It is also why Deskhand can’t be on the Mac App Store.",
+      text: "If a macOS update removes one, the feature that needs it stops working. The rest of the app still works. This is also why Deskhand can’t be on the Mac App Store.",
     },
     {
       title: "It takes over ⌘⇥",
       text: "Only while the window switcher is on. If the app is force-quit, ⌘⇥ stays off until you open Deskhand again.",
     },
     {
-      title: "Not every monitor listens",
-      text: "Brightness on external displays goes over DDC/CI. Some monitors ignore it, and some hubs and adapters block it.",
+      title: "Brightness control depends on the monitor",
+      text: "Deskhand controls external monitors over DDC/CI. Some monitors ignore it, and some hubs and adapters block it.",
     },
     {
-      title: "One tool per job",
-      text: "Switch off other mouse or brightness apps first. Two at once fight each other.",
+      title: "Turn off similar apps first",
+      text: "If another app controls your mouse or brightness, turn it off. The two get in each other’s way.",
     },
     {
       title: "It asks before it updates",
