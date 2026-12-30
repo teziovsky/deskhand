@@ -126,9 +126,9 @@ export const en: Copy = {
   modulesTitle: "Use one module, or all five.",
   modulesLead:
     "I was running four utilities and using a part of each. Deskhand is the parts I needed, in one place. A module that is off stops completely and keeps its settings.",
-  privacyTitle: "It keeps to itself.",
+  privacyTitle: "Your data stays on your Mac.",
   privacyLead:
-    "Deskhand collects nothing. It goes online only to look for a new version, and only if you let it. Your settings and your shelf stay in a folder on your Mac. This page has no analytics either.",
+    "Deskhand collects nothing. It goes online only for updates, and only if you let it. It reads the list of versions from this site and downloads a new one from GitHub. Your settings and your shelf stay in a folder on your Mac. This page has no analytics either.",
   permissions: [
     {
       name: "Accessibility",
