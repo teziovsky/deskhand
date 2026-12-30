@@ -129,7 +129,7 @@ export const pl: Copy = {
     "Wcześniej działały u mnie cztery narzędzia, a z każdego przydawała mi się tylko część. Deskhand zbiera te części w jednym miejscu. Wyłączony moduł przestaje działać, ale zachowuje ustawienia.",
   privacyTitle: "Twoje dane zostają u Ciebie.",
   privacyLead:
-    "Deskhand niczego nie zbiera. Łączy się z siecią tylko po to, żeby sprawdzić, czy jest nowa wersja, i tylko za Twoją zgodą. Ustawienia i zawartość półki zostają w folderze na Twoim Macu. Ta strona też nie ma analityki.",
+    "Deskhand niczego nie zbiera. Łączy się z siecią tylko po aktualizacje i tylko za Twoją zgodą. Listę wersji pobiera z tej strony, a nową wersję z GitHuba. Ustawienia i zawartość Półki zostają w folderze na Twoim Macu. Ta strona też nie ma analityki.",
   permissions: [
     {
       name: "Dostępność",
